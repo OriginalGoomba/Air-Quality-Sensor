@@ -9,8 +9,8 @@
 
 Adafruit_PM25AQI aqi = Adafruit_PM25AQI();
 
-const char* ssid = "REDACTED";
-const char* password = "REDACTED";
+const char* ssid = "";
+const char* password = "";
 const char* mqtt_server = "10.0.0.94";
 
 WiFiClient espClient;
